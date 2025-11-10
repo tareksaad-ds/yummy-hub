@@ -1,0 +1,9 @@
+.decorativeText {
+  font-family: var(--font-script);
+  font-size: 25px;
+  padding: 20px;
+  margin-bottom: 0px !important;
+  padding-bottom: 0px !important;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
